@@ -35,7 +35,6 @@ This is a simple collection of my changes to GTNH modpack. These changes are sim
 
 * Clean View
 * Journey Map Unlimited
-* Spark (https://github.com/GTNewHorizons/spark)
 * Shared Prospecting (https://github.com/GTNewHorizons/SharedProspecting)
 * AE2 Web Integration (https://github.com/kuba6000/AE2-Web-Integration)
 * Lag Goggles (https://github.com/FalsePattern/LagGogglesLegacy)
@@ -54,7 +53,6 @@ This is a simple collection of my changes to GTNH modpack. These changes are sim
 # Server Mod Additions
 
 * Journey Map Unlimited
-* Spark (https://github.com/GTNewHorizons/spark)
 * Shared Prospecting (https://github.com/GTNewHorizons/SharedProspecting)
 * AE2 Web Integration (https://github.com/kuba6000/AE2-Web-Integration)
 * Lag Goggles (https://github.com/FalsePattern/LagGogglesLegacy)
